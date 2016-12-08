@@ -10,9 +10,19 @@ An assembly language statement consists of from one to three fields.  These are:
 * Operand - Used to supply additional information.  For a machine language instruction this a label.
 
 ##Symbolic Operation Codes:
-01 `ADD`        02 `SUB`     03 `MULT`     04 `DIV`     05 `LOAD`
-06 `STORE`    07 `READ`  08 `WRITE`     09 `B`        10 `BM`
-11 `BZ`           12 `BP`        13 `HALT`
+01 `ADD`        
+02 `SUB`     
+03 `MULT`     
+04 `DIV`     
+05 `LOAD`   
+06 `STORE`    
+07 `READ`   
+08 `WRITE`     
+09 `B`        
+10 `BM`   
+11 `BZ`           
+12 `BP`        
+13 `HALT`   
 
 ##Symbols
 **Labels** and **operands** are from 1 to 10 characters in length, the first of which is a *letter* and the remaining may be letters and digits.
@@ -39,21 +49,21 @@ Data after a ";" is a comment.
 ###Example
 
 The following is an assembler language program which will read in a number "n" and then compute and print the value of n!.
-`                org 100`
-                `read n`
-`more        load n; This is a comment`
-
-`;Here is a comment that sit on its own line.`
-                `mult fac`
-                `store fac`
-                `load n`
-                `sub one`
-                `store n`
-                `bp more`
-                `write fac`
-                `halt`
-`n              ds 100; just to show that you code can handle big areas.`
-`fac           dc 1`
-`one          dc 1`
-`test          dc 1234 ; show your program can handle big constants.`
-                `end`
+`                org 100`   
+                `read n`   
+`more        load n; This is a comment`   
+   
+`;Here is a comment that sit on its own line.`   
+                `mult fac`   
+                `store fac`   
+                `load n`   
+                `sub one`   
+                `store n`   
+                `bp more`   
+                `write fac`  
+                `halt`   
+`n              ds 100; just to show that you code can handle big areas.`   
+`fac           dc 1`   
+`one          dc 1`   
+`test          dc 1234 ; show your program can handle big constants.`   
+                `end`   
